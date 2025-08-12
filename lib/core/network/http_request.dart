@@ -6,6 +6,7 @@ abstract class IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   });
 
   Future<dynamic> post({
@@ -13,6 +14,7 @@ abstract class IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   });
 
   Future<dynamic> put({
@@ -20,6 +22,7 @@ abstract class IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   });
 
   Future<dynamic> patch({
@@ -27,6 +30,7 @@ abstract class IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   });
 
   Future<dynamic> delete({
@@ -34,6 +38,7 @@ abstract class IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   });
 
   Future<dynamic> upload({

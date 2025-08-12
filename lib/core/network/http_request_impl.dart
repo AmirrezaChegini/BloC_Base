@@ -27,13 +27,14 @@ class HttpRequestImpl implements IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   }) async {
     try {
       final Response response = await _dio.get(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header),
+        options: Options(headers: header, responseType: responseType),
       );
       return response.data;
     } on DioException catch (e) {
@@ -47,13 +48,14 @@ class HttpRequestImpl implements IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   }) async {
     try {
       final Response response = await _dio.post(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header),
+        options: Options(headers: header, responseType: responseType),
       );
       return response.data;
     } on DioException catch (e) {
@@ -67,13 +69,14 @@ class HttpRequestImpl implements IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   }) async {
     try {
       final Response response = await _dio.put(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header),
+        options: Options(headers: header, responseType: responseType),
       );
       return response.data;
     } on DioException catch (e) {
@@ -87,13 +90,14 @@ class HttpRequestImpl implements IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   }) async {
     try {
       final Response response = await _dio.patch(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header),
+        options: Options(headers: header, responseType: responseType),
       );
       return response.data;
     } on DioException catch (e) {
@@ -107,13 +111,14 @@ class HttpRequestImpl implements IHttpRequest {
     Object? data,
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
+    ResponseType? responseType,
   }) async {
     try {
       final Response response = await _dio.delete(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header),
+        options: Options(headers: header, responseType: responseType),
       );
       return response.data;
     } on DioException catch (e) {
