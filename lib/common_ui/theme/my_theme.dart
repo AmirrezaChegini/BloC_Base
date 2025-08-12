@@ -22,7 +22,7 @@ class MyTheme {
   };
 }
 
-extension ThemeExtension on ThemeData {
+extension ThemeExtension on BuildContext {
   Map<ColorsName, Color> get customColors =>
       Theme.of(ContextProvider.context!).brightness == Brightness.dark
       ? MyTheme.darkColors
