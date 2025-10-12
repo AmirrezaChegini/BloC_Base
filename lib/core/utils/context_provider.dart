@@ -5,6 +5,6 @@ class ContextProvider {
   const ContextProvider._internal();
   factory ContextProvider() => _i;
 
-  static GlobalKey<NavigatorState>? navigatorKey;
-  static BuildContext? context = navigatorKey?.currentContext;
+  static GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
+  static BuildContext context = navigatorKey.currentContext!;
 }

@@ -9,10 +9,10 @@ import 'package:get_it/get_it.dart';
 final GetIt locator = GetIt.I;
 
 void initBindings() {
-  /// Classes
+  /// ----- Classes -----
   locator.registerSingleton<IHttpRequest>(HttpRequestImpl());
 
-  /// Sample Feature
+  /// ----- Sample Feature -----
   locator.registerLazySingleton<ISampleDatasource>(() => SampleDatasourceImpl(locator()));
   locator.registerLazySingleton<ISampleRepository>(() => SampleRepositoryImpl(locator()));
   locator.registerLazySingleton<GetSampleUseCase>(() => GetSampleUseCase(locator()));

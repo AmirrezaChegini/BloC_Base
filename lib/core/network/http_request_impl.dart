@@ -162,7 +162,7 @@ class HttpRequestImpl implements IHttpRequest {
     CancelToken? cancelToken,
   }) async {
     try {
-      await _dio.download(
+      final Response response = await _dio.download(
         urlPath,
         savePath,
         data: data,
@@ -171,6 +171,7 @@ class HttpRequestImpl implements IHttpRequest {
         onReceiveProgress: onReceive,
         cancelToken: cancelToken,
       );
+      return response.data;
     } on DioException catch (e) {
       ErrorHandler.handleError(e);
     }

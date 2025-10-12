@@ -19,7 +19,7 @@ class AuthStorage {
   }
 
   static void loadData() {
-    token = LocalStorage.readData(key: MyConstants.token);
+    token = LocalStorage.readData(key: MyConstants.token) ?? '';
   }
 
   static bool isLogin() {

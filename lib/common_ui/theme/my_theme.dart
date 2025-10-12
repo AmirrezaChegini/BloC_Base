@@ -1,4 +1,3 @@
-import 'package:bloc_base/core/utils/context_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:bloc_base/common_ui/resources/my_colors.dart';
 
@@ -9,24 +8,15 @@ class MyTheme {
   const MyTheme._internal();
   factory MyTheme() => _i;
 
-  static final ThemeData light = ThemeData(brightness: Brightness.light);
+  static final ThemeData light = ThemeData(brightness: Brightness.dark);
 
-  static final ThemeData dark = ThemeData(brightness: Brightness.dark);
+  static final ThemeData dark = ThemeData(brightness: Brightness.light);
 
   static Map<ColorsName, Color> get lightColors => {
-    ColorsName.primaryColor: MyColors.white,
+    ColorsName.primaryColor: MyColors.black,
   };
 
   static Map<ColorsName, Color> get darkColors => {
-    ColorsName.primaryColor: MyColors.black,
+    ColorsName.primaryColor: MyColors.white,
   };
-}
-
-extension ThemeExtension on BuildContext {
-  Map<ColorsName, Color> get customColors =>
-      Theme.of(ContextProvider.context!).brightness == Brightness.dark
-      ? MyTheme.darkColors
-      : MyTheme.lightColors;
-
-  Color get primaryColor => customColors[ColorsName.primaryColor]!;
 }

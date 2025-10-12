@@ -1,5 +1,3 @@
-sealed class SampleEvent {
-  const SampleEvent();
-}
+sealed class SampleEvent {}
 
 class GetSampleEvent extends SampleEvent {}

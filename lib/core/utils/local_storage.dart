@@ -15,8 +15,8 @@ class LocalStorage {
     await _box.setString(key, value);
   }
 
-  static String readData({required String key}) {
-    return _box.getString(key) ?? '';
+  static String? readData({required String key}) {
+    return _box.getString(key);
   }
 
   static Future<void> deleteData({required String key}) async {

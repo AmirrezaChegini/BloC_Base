@@ -51,7 +51,7 @@ abstract class IHttpRequest {
     CancelToken? cancelToken,
   });
 
-  Future download({
+  Future<dynamic> download({
     required String urlPath,
     required String savePath,
     Object? data,

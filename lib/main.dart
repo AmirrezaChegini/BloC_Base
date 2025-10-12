@@ -7,7 +7,6 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:bloc_base/common_ui/theme/my_theme.dart';
 import 'package:bloc_base/core/auth_storage/auth_storage.dart';
 import 'package:bloc_base/core/routers/my_routes.dart';
-import 'package:bloc_base/core/utils/my_scroll_behavior.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -30,7 +29,6 @@ class MainApp extends StatelessWidget {
       themeMode: ThemeService.getTheme(),
       locale: const Locale('en', 'US'),
       supportedLocales: const [Locale('en', 'US')],
-      scrollBehavior: MyScrollBehavior(),
       routerConfig: appPages,
       localizationsDelegates: const [
         AppLocalizations.delegate,

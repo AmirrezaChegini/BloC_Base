@@ -1,7 +1,7 @@
 name: bloc_base
-description: "A new Flutter project."
+description: "BloC base project."
 publish_to: 'none'
-version: 0.1.0
+version: 1.0.0+1
 
 environment:
   sdk: ^3.8.1
@@ -20,12 +20,24 @@ dependencies:
   intl: ^0.20.2
   pretty_dio_logger: ^1.4.0
   shared_preferences: ^2.5.3
+  vector_graphics: ^1.1.19
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  change_app_package_name: ^1.4.0
+  vector_graphics_compiler: ^1.1.19
 
 flutter:
   uses-material-design: true
   generate: true
+  assets:
+    - assets/audios/
+    - assets/data/
+    - assets/fonts/
+    - assets/images/
+    - assets/videos/
+    - path: assets/svg/
+      transformers:
+        - package: vector_graphics_compiler
