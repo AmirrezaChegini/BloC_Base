@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:bloc/bloc.dart';
 import 'package:bloc_base/core/utils/base_status.dart';
+import 'package:bloc_base/features/sample/domain/entity/sample_entity.dart';
 import 'package:bloc_base/features/sample/domain/usecases/get_sample_usecase.dart';
 import 'package:bloc_base/features/sample/params/sample_params.dart';
 import 'package:bloc_base/features/sample/presentation/bloc/sample_event.dart';
@@ -18,6 +19,8 @@ class SampleBloc extends Bloc<SampleEvent, SampleState> {
   final GetSampleUseCase getSampleUseCase;
 
   /// ------------Variables------------
+  SampleEntity sampleEntity = const SampleEntity();
+  SampleParams sampleParams = SampleParams();
 
   /// ------------Controllers------------
 
@@ -28,9 +31,10 @@ class SampleBloc extends Bloc<SampleEvent, SampleState> {
     GetSampleEvent event,
     Emitter<SampleState> emit,
   ) async {
-    await getSampleUseCase(SampleParams()).then(
+    await getSampleUseCase(sampleParams).then(
       (value) => value.fold(
         (data) {
+          sampleEntity = data;
           emit(state.copyWith(getSampleStatus: const BaseComplete('')));
         },
         (error) {
