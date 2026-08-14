@@ -8,9 +8,9 @@ class AuthStorage {
 
   static String token = '';
 
-  static Future<void> saveData({required String newTokenParams}) async {
-    await LocalStorage.saveData(key: MyConstants.token, value: newTokenParams);
-    token = newTokenParams;
+  static Future<void> saveData({required String newToken}) async {
+    await LocalStorage.saveData(key: MyConstants.token, value: newToken);
+    token = newToken;
   }
 
   static Future<void> deleteData() async {

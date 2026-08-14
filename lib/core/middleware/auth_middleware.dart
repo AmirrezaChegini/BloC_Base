@@ -1,7 +1,7 @@
 import 'dart:async';
 
+import 'package:bloc_base/core/utils/auth_storage.dart';
 import 'package:flutter/material.dart';
-import 'package:bloc_base/core/auth_storage/auth_storage.dart';
 import 'package:bloc_base/core/routers/my_routes.dart';
 import 'package:go_router/go_router.dart';
 

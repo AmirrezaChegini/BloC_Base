@@ -1,15 +1,15 @@
 import 'package:bloc_base/core/utils/my_device.dart';
 
-dynamic checkPlatform({
+dynamic setPlatform({
   dynamic android,
   dynamic iOS,
   dynamic web,
 }) {
-  if (MyDevice.isAndroid()) {
+  if (MyDevice.isAndroid) {
     return android;
-  } else if (MyDevice.isIOS()) {
+  } else if (MyDevice.isIOS) {
     return iOS;
-  } else if (MyDevice.isWeb()) {
+  } else if (MyDevice.isWeb) {
     return web;
   }
 }

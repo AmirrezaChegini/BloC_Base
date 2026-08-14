@@ -3,6 +3,9 @@ class MyConstants {
   const MyConstants._internal();
   factory MyConstants() => _i;
 
+  /// Shared Preferences Keys
   static const String token = 'TOKEN';
   static const String theme = 'THEME';
+
+  /// Other key
 }

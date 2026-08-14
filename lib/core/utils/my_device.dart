@@ -48,17 +48,11 @@ class MyDevice {
   }
 
   /// Get Device based on platform
-  static bool isIOS() {
-    return defaultTargetPlatform == TargetPlatform.iOS;
-  }
+  static bool get isIOS => defaultTargetPlatform == TargetPlatform.iOS;
 
-  static bool isAndroid() {
-    return defaultTargetPlatform == TargetPlatform.android;
-  }
+  static bool get isAndroid => defaultTargetPlatform == TargetPlatform.android;
 
-  static bool isWeb() {
-    return kIsWeb;
-  }
+  static bool get isWeb => kIsWeb;
 
   /// Set Device based on orientation
   static Future<void> setPortrait() async {

@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:bloc_base/core/auth_storage/auth_storage.dart';
+import 'package:bloc_base/core/utils/auth_storage.dart';
 
 class TokenInterceptor extends Interceptor {
   @override

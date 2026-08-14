@@ -1,4 +1,4 @@
-import 'package:bloc_base/core/status/base_status.dart';
+import 'package:bloc_base/core/utils/base_status.dart';
 
 class SampleState {
   final BaseStatus getSampleStatus;

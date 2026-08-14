@@ -20,7 +20,6 @@ class HttpRequestImpl implements IHttpRequest {
     TokenInterceptor(),
   ]);
 
-
   @override
   Future get({
     required String path,
@@ -28,13 +27,22 @@ class HttpRequestImpl implements IHttpRequest {
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
     ResponseType? responseType,
+    Duration? sendTimeout,
+    Duration? receiveTimeout,
+    Duration? connectTimeout,
   }) async {
     try {
       final Response response = await _dio.get(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header, responseType: responseType),
+        options: Options(
+          headers: header,
+          responseType: responseType,
+          sendTimeout: sendTimeout,
+          receiveTimeout: receiveTimeout,
+          connectTimeout: connectTimeout,
+        ),
       );
       return response.data;
     } on DioException catch (e) {
@@ -49,13 +57,22 @@ class HttpRequestImpl implements IHttpRequest {
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
     ResponseType? responseType,
+    Duration? sendTimeout,
+    Duration? receiveTimeout,
+    Duration? connectTimeout,
   }) async {
     try {
       final Response response = await _dio.post(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header, responseType: responseType),
+        options: Options(
+          headers: header,
+          responseType: responseType,
+          sendTimeout: sendTimeout,
+          receiveTimeout: receiveTimeout,
+          connectTimeout: connectTimeout,
+        ),
       );
       return response.data;
     } on DioException catch (e) {
@@ -70,13 +87,22 @@ class HttpRequestImpl implements IHttpRequest {
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
     ResponseType? responseType,
+    Duration? sendTimeout,
+    Duration? receiveTimeout,
+    Duration? connectTimeout,
   }) async {
     try {
       final Response response = await _dio.put(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header, responseType: responseType),
+        options: Options(
+          headers: header,
+          responseType: responseType,
+          sendTimeout: sendTimeout,
+          receiveTimeout: receiveTimeout,
+          connectTimeout: connectTimeout,
+        ),
       );
       return response.data;
     } on DioException catch (e) {
@@ -91,13 +117,22 @@ class HttpRequestImpl implements IHttpRequest {
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
     ResponseType? responseType,
+    Duration? sendTimeout,
+    Duration? receiveTimeout,
+    Duration? connectTimeout,
   }) async {
     try {
       final Response response = await _dio.patch(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header, responseType: responseType),
+        options: Options(
+          headers: header,
+          responseType: responseType,
+          sendTimeout: sendTimeout,
+          receiveTimeout: receiveTimeout,
+          connectTimeout: connectTimeout,
+        ),
       );
       return response.data;
     } on DioException catch (e) {
@@ -112,13 +147,22 @@ class HttpRequestImpl implements IHttpRequest {
     Map<String, dynamic>? queryParameters,
     Map<String, dynamic>? header,
     ResponseType? responseType,
+    Duration? sendTimeout,
+    Duration? receiveTimeout,
+    Duration? connectTimeout,
   }) async {
     try {
       final Response response = await _dio.delete(
         path,
         data: data,
         queryParameters: queryParameters,
-        options: Options(headers: header, responseType: responseType),
+        options: Options(
+          headers: header,
+          responseType: responseType,
+          sendTimeout: sendTimeout,
+          receiveTimeout: receiveTimeout,
+          connectTimeout: connectTimeout,
+        ),
       );
       return response.data;
     } on DioException catch (e) {

@@ -1,11 +1,11 @@
 import 'package:bloc_base/common_ui/theme/theme_service.dart';
+import 'package:bloc_base/core/utils/auth_storage.dart';
 import 'package:bloc_base/core/utils/local_storage.dart';
 import 'package:bloc_base/l10n/app_localizations.dart';
 import 'package:bloc_base/init_bindings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:bloc_base/common_ui/theme/my_theme.dart';
-import 'package:bloc_base/core/auth_storage/auth_storage.dart';
 import 'package:bloc_base/core/routers/my_routes.dart';
 
 Future<void> main() async {

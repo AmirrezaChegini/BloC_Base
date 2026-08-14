@@ -10,6 +10,10 @@ class BaseLoading extends BaseStatus {
   const BaseLoading();
 }
 
+class BaseLoadingMore extends BaseStatus {
+  const BaseLoadingMore();
+}
+
 class BaseEmpty extends BaseStatus {
   const BaseEmpty();
 }
@@ -19,13 +23,13 @@ class BaseNotAuth extends BaseStatus {
 }
 
 class BaseComplete<T> extends BaseStatus {
-  final T data;
+  final T? data;
 
   const BaseComplete(this.data);
 }
 
 class BaseError extends BaseStatus {
-  final String errorMessage;
+  final String? errorMessage;
 
   const BaseError(this.errorMessage);
 }
